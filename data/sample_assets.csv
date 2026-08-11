@@ -1,0 +1,4 @@
+asset_code,city,state,zone,latitude,longitude,installed_year,technology,wattage,status
+PUN-LT-101,Pune,Maharashtra,Kothrud,18.5074,73.8077,2022,LED,70,Active
+PUN-LT-102,Pune,Maharashtra,Shivajinagar,18.5308,73.8470,2020,LED,90,Active
+MUM-LT-103,Mumbai,Maharashtra,Andheri,19.1197,72.8468,2019,LED,90,Active
